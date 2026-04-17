@@ -1,0 +1,17 @@
+{
+  "name": "doc-to-pdf",
+  "version": "1.0.0",
+  "description": "Convert office documents (DOCX, DOC, PPT, PPTX, XLS, XLSX, CSV, TXT, ODT, RTF) to PDF. Powered by PDFAPIHub.",
+  "type": "module",
+  "main": "index.ts",
+  "keywords": ["openclaw", "doc-to-pdf", "docx-to-pdf", "word-to-pdf", "ppt-to-pdf", "excel-to-pdf", "document-conversion", "libreoffice", "pdfapihub", "clawhub", "ai-agent"],
+  "author": "PDFAPIHub <hello@pdfapihub.com>",
+  "license": "MIT",
+  "homepage": "https://pdfapihub.com",
+  "repository": { "type": "git", "url": "https://github.com/PdfApiHub/openclaw-doc-to-pdf" },
+  "openclaw": {
+    "extensions": ["./index.ts"], "skills": ["./skills"],
+    "compat": { "pluginApi": ">=2026.3.24-beta.2", "minGatewayVersion": "2026.3.24-beta.2" },
+    "build": { "openclawVersion": "2026.3.24-beta.2", "pluginSdkVersion": "2026.3.24-beta.2" }
+  }
+}
