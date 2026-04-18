@@ -16,6 +16,8 @@ Get your **free API key** at [https://pdfapihub.com](https://pdfapihub.com).
 ```json
 { "plugins": { "entries": { "doc-to-pdf": { "enabled": true, "env": { "PDFAPIHUB_API_KEY": "your-key" } } } } }
 ```
+**Privacy note:** Files you process are uploaded to PDFAPIHub's cloud service. Files are auto-deleted after 30 days.
+
 ## Examples
 - *"Convert this Word document to PDF"*
 - *"Convert this PowerPoint to PDF"*
